@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/kreaton/MidiPiano?style=flat&logo=github&color=yellow)](https://github.com/kreaton/MidiPiano/stargazers)
 
-⭐ If MIDI Piano is fun to play with, [star it on GitHub](https://github.com/kreaton/MidiPiano). It's free, made by one developer, and stars are how other people find it.
+⭐ If MIDI Piano is fun to play with, [star it on GitHub](https://github.com/kreaton/MidiPiano). It's free, made by one developer, and stars are how other people find it. I'd also be grateful if you [buy me a coffee ☕](https://www.buymeacoffee.com/phejndorf) to show your appreciation.
 
 ![MIDI Piano: a one-octave keyboard with instrument picker](images/banner.png)
 
